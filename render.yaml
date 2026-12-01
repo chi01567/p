@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: shiguang-cultural-archive
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
